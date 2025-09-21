@@ -1,0 +1,12 @@
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\bin\Debug\net6.0\Portfolio.Entities.deps.json
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\bin\Debug\net6.0\Portfolio.Entities.dll
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\bin\Debug\net6.0\Portfolio.Entities.pdb
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\Portfolio.Entities.csproj.AssemblyReference.cache
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\Portfolio.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\Portfolio.Entities.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\Portfolio.Entities.AssemblyInfo.cs
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\Portfolio.Entities.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\Portfolio.Entities.dll
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\refint\Portfolio.Entities.dll
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\Portfolio.Entities.pdb
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Entities\obj\Debug\net6.0\ref\Portfolio.Entities.dll

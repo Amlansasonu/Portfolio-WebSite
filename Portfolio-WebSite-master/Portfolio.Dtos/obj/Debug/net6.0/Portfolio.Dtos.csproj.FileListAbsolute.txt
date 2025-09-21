@@ -1,0 +1,11 @@
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\bin\Debug\net6.0\Portfolio.Dtos.deps.json
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\bin\Debug\net6.0\Portfolio.Dtos.dll
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\bin\Debug\net6.0\Portfolio.Dtos.pdb
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\Portfolio.Dtos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\Portfolio.Dtos.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\Portfolio.Dtos.AssemblyInfo.cs
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\Portfolio.Dtos.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\Portfolio.Dtos.dll
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\refint\Portfolio.Dtos.dll
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\Portfolio.Dtos.pdb
+C:\Users\hp\Downloads\Portfolio-WebSite-master\Portfolio-WebSite-master\Portfolio.Dtos\obj\Debug\net6.0\ref\Portfolio.Dtos.dll
